@@ -9,3 +9,8 @@ Class {
 DieTest >> testInitializeIsOk [
 	self assert:Die new faces equals: 6
 ]
+
+{ #category : 'tests' }
+DieTest >> testInitializeIsOk2 [
+	self assert:Die new faces equals: 6
+]
